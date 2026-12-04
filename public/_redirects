@@ -1,5 +1,0 @@
-# Trang đã chuyển sang tên miền riêng. Cloudflare Pages (phục vụ tên miền cũ
-# donggoitrithuc.mavatraining.com) đẩy mọi đường dẫn sang tên miền mới, giữ nguyên
-# đường dẫn con, để link cũ trong quảng cáo và tin nhắn không bị chết.
-# Vercel không đọc tệp này nên tên miền mới không bị ảnh hưởng.
-/*  https://donggoitrithuc.nguyenanhviet.com/:splat  301
