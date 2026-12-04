@@ -1,7 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 
-// Site chạy ở donggoitrithuc.mavatraining.com với trang E-Learning ở địa chỉ gốc.
+// Site chạy ở donggoitrithuc.nguyenanhviet.com với trang E-Learning ở địa chỉ gốc.
 // Trang workshop cũ vẫn giữ trong code; build với SITE_VARIANT=workshop để đưa nó ra gốc.
 // Trang gốc được chọn ngay lúc build chứ không chọn bằng điều kiện trong trang,
 // vì Astro gộp CSS của mọi component được import vào cùng một trang,
@@ -9,7 +9,7 @@ import { defineConfig } from 'astro/config';
 const variant = process.env.SITE_VARIANT === 'workshop' ? 'workshop' : 'elearning';
 
 const sites = {
-  elearning: 'https://donggoitrithuc.mavatraining.com',
+  elearning: 'https://donggoitrithuc.nguyenanhviet.com',
   workshop: 'https://donggoi.mavatraining.com',
 };
 

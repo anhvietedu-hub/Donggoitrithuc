@@ -1,5 +1,5 @@
 /**
- * MỘT FILE DUY NHẤT cho Web App của landing page donggoitrithuc.mavatraining.com.
+ * MỘT FILE DUY NHẤT cho Web App của landing page donggoitrithuc.nguyenanhviet.com.
  * Gồm hai việc:
  *   1. Nhận đăng ký từ form và ghi vào trang tính đầu tiên.
  *   2. Đếm lượt truy cập (trang tính "LuotTruyCap") và trả số liệu cho trang /bao-cao/.
