@@ -31,21 +31,22 @@ export const registerForm = {
 // không chuyển học viên sang một trang thanh toán thiếu số tài khoản.
 export const checkout = {
   bank: {
-    name: 'Ngân hàng Thương mại cổ phần Quân đội (MB) - chi nhánh Tây Hà Nội',
-    binKey: 'mbbank',
-    account: '1121888999',
-    holder: 'CÔNG TY CP TVDT VÀ PTNNL MAVA',
+    name: 'Ngân hàng Thương mại cổ phần Việt Nam Thịnh Vượng (VPBank)',
+    binKey: 'vpbank',
+    account: '0968126930',
+    holder: 'NGUYỄN ANH VIỆT',
   },
   // Nội dung chuyển khoản = họ tên + số điện thoại học viên + tên khoá học (hậu tố này).
   // Bỏ dấu và ký tự đặc biệt vì nhiều ngân hàng lọc mất chúng.
   transferSuffix: 'DGTT',
-  // Mô tả thật cách kích hoạt; không hứa "tự động" vì MAVA kích hoạt tay.
-  activation: 'MAVA sẽ liên hệ và kích hoạt tài khoản học cho bạn muộn nhất 24 giờ sau khi nhận được học phí.',
+  // Mô tả thật cách kích hoạt; không hứa "tự động" vì kích hoạt bằng tay.
+  activation: 'Tôi sẽ liên hệ và kích hoạt tài khoản học cho bạn muộn nhất 24 giờ sau khi nhận được học phí.',
   zalo: '0968 126 930',
   facebook: 'https://www.facebook.com/viettrainer/',
+  // Thu vào tài khoản cá nhân nên không có pháp nhân; để trống thì trang tự ẩn mục này.
   legal: {
-    company: 'Công ty Cổ phần Tư vấn Đào tạo và Phát triển Nguồn Nhân lực MAVA',
-    taxCode: '0110952026',
+    company: '',
+    taxCode: '',
   },
 };
 
@@ -58,10 +59,9 @@ export const contact = {
   hotline: '0968 126 930',
   hotlineTel: '0968126930',
   zalo: 'https://zalo.me/0968126930',
-  email: 'mavatraining.company@gmail.com',
-  company: 'Công ty Cổ phần Tư vấn Đào tạo và Phát triển Nguồn Nhân lực MAVA',
-  address:
-    'Phòng 401, Tầng 4, Dịch vụ 8, LK214, Khu đô thị Xa La, Phường Hà Đông, thành phố Hà Nội',
+  email: '',
+  company: '',
+  address: '',
 };
 
 export const deliverables = [
@@ -223,7 +223,7 @@ export const elearningPerks = [
 
 export const trainer = {
   name: 'Nguyễn Anh Việt',
-  role: 'COO MAVA Company',
+  role: 'Trainer',
   credential: 'NLP Master Coach',
   clients: [
     'F88',
@@ -250,7 +250,7 @@ export const trainer = {
 export const gallery = [
   {
     src: '/images/el/teaching.jpg',
-    alt: 'Trainer Nguyễn Anh Việt trao đổi với học viên trong một lớp đào tạo của MAVA',
+    alt: 'Trainer Nguyễn Anh Việt trao đổi với học viên trong một lớp đào tạo do tôi trực tiếp đứng',
     caption: 'Lớp đào tạo trực tiếp tại doanh nghiệp',
   },
   {
@@ -265,7 +265,7 @@ export const gallery = [
   },
   {
     src: '/images/v2/classroom.jpg',
-    alt: 'Một lớp đào tạo đông học viên của MAVA chụp ảnh tập thể cuối buổi',
+    alt: 'Một lớp đào tạo đông học viên chụp ảnh tập thể cuối buổi',
     caption: 'Kết thúc buổi học, mỗi người mang về một bộ tài liệu',
   },
   {
@@ -275,7 +275,7 @@ export const gallery = [
   },
   {
     src: '/images/v2/team-two.jpg',
-    alt: 'Đội ngũ Nhất Tín Logistics hoàn thành chương trình đào tạo nội bộ cùng MAVA',
+    alt: 'Đội ngũ Nhất Tín Logistics hoàn thành chương trình đào tạo nội bộ cùng tôi',
     caption: 'Đội ngũ nội bộ sau khi chuẩn hoá tài liệu đào tạo',
   },
 ];
@@ -300,7 +300,7 @@ export const gifts = [
     value: 500000,
   },
   {
-    name: 'Cộng đồng học viên MAVA',
+    name: 'Cộng đồng học viên của tôi',
     image: '/images/el/gifts/qua-4',
     body: 'Nơi chia sẻ tài liệu, nhận góp ý cho sản phẩm bạn đóng gói.',
     value: 500000,
@@ -321,7 +321,7 @@ export const audienceMisfit = [
   { icon: 'noexp', text: 'Bạn chưa có kinh nghiệm chuyên môn nào để đóng gói. Khoá học giúp hệ thống hoá cái bạn đã có, không tạo ra chuyên môn thay bạn.' },
 ];
 
-// Video cảm nhận học viên trên kênh YouTube MAVA TRAINING.
+// Video cảm nhận học viên trên kênh YouTube.
 // Tên và vai trò lấy từ chính tiêu đề video, không tự đặt thêm.
 export const testimonialVideos = [
   {

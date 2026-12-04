@@ -34,9 +34,9 @@
   display: inline-block;
   padding: 8px 18px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 206, 31, 0.36);
-  background: rgba(255, 206, 31, 0.12);
-  color: #ffdf7a;
+  border: 1px solid rgba(212, 175, 55, 0.36);
+  background: rgba(212, 175, 55, 0.12);
+  color: #e8c766;
   font-weight: 600;
   font-size: 15px;
 }
@@ -57,12 +57,12 @@
   padding: 14px 28px;
   border-radius: var(--r-panel);
   background: var(--beam);
-  color: #2b1f00;
+  color: #0b2545;
 }
 
 .co-price s {
   font-size: 18px;
-  color: #6b4d00;
+  color: #6b5410;
 }
 
 .co-price strong {
@@ -78,12 +78,12 @@
   max-width: 52ch;
   padding: 11px 18px;
   border-radius: 12px;
-  border: 1px solid rgba(255, 206, 31, 0.5);
-  background: rgba(255, 206, 31, 0.14);
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  background: rgba(212, 175, 55, 0.14);
   font-size: 16px;
   font-weight: 700;
   line-height: 1.45;
-  color: #ffdf7a;
+  color: #e8c766;
 }
 
 .co-clock {

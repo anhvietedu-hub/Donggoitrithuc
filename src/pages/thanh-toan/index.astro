@@ -8,7 +8,7 @@ import Tracker from '../../components/Tracker.astro';
 const ready = checkoutReady();
 const bank = checkout.bank;
 const bin = BANK_BINS[bank.binKey] ?? '';
-const title = 'Hoàn tất đăng ký khoá E-Learning Kỹ năng Đóng gói Tri thức | MAVA';
+const title = 'Hoàn tất đăng ký khoá E-Learning Kỹ năng Đóng gói Tri thức | Nguyễn Anh Việt';
 
 const steps = [
   { head: 'Chuyển khoản học phí', body: 'Quét mã QR hoặc chuyển theo thông tin bên dưới.' },
@@ -27,14 +27,12 @@ const faqs = [
   {
     q: 'Tôi quên ghi số điện thoại trong nội dung chuyển khoản',
     a: checkout.zalo
-      ? `Không sao. Chụp màn hình giao dịch thành công và gửi qua Zalo ${checkout.zalo} hoặc Facebook MAVA. Đội ngũ MAVA sẽ đối chiếu và kích hoạt cho bạn.`
+      ? `Không sao. Chụp màn hình giao dịch thành công và gửi qua Zalo ${checkout.zalo} hoặc Facebook của tôi. Tôi sẽ đối chiếu và kích hoạt cho bạn.`
       : '',
   },
   {
-    q: 'Làm sao để chắc chắn tôi chuyển đúng tài khoản của MAVA?',
-    a: checkout.legal.company
-      ? `Tài khoản nhận học phí là tài khoản doanh nghiệp đứng tên ${bank.holder}, tức ${checkout.legal.company}, mã số thuế ${checkout.legal.taxCode}. Bạn có thể tra mã số thuế này trên cổng thông tin của cơ quan thuế để đối chiếu tên công ty trước khi chuyển.`
-      : '',
+    q: 'Làm sao để chắc chắn tôi chuyển đúng tài khoản?',
+    a: `Khi quét mã QR hoặc nhập số tài khoản, app ngân hàng sẽ hiện tên chủ tài khoản là ${bank.holder}. Đúng tên này mới chuyển. Nếu còn phân vân, nhắn Zalo ${checkout.zalo} để tôi xác nhận trực tiếp.`,
   },
 ];
 ---
@@ -43,7 +41,8 @@ const faqs = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href="/images/logo.png" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="/images/nav/favicon.png" />
     <title>{title}</title>
     <!-- Trang sau khi đăng ký, không cần xuất hiện trên Google. -->
     <meta name="robots" content="noindex, nofollow" />
@@ -52,8 +51,8 @@ const faqs = [
   <body class="co-body">
     <header class="topbar">
       <div class="shell topbar-in">
-        <a class="brand" href="/" aria-label="MAVA, về trang khoá học">
-          <img src="/images/el/logo.png" alt="MAVA" width="480" height="279" />
+        <a class="brand" href="/" aria-label="Nguyễn Anh Việt, về trang khoá học">
+          <img src="/images/nav/logo-ngang-trang.png" alt="Nguyễn Anh Việt - Trainer, Coach" width="1000" height="248" />
         </a>
       </div>
     </header>
@@ -174,7 +173,7 @@ const faqs = [
         <div class="shell co-center">
           <h2 class="h-sec co-center">Chuyển khoản xong?</h2>
           <p class="sec-lede co-lede">
-            Chụp màn hình giao dịch thành công và gửi cho MAVA để được kích hoạt nhanh nhất.
+            Chụp màn hình giao dịch thành công và gửi cho tôi để được kích hoạt nhanh nhất.
           </p>
           {checkout.zalo ? (
             <div class="co-done-btns">
@@ -210,14 +209,14 @@ const faqs = [
       <div class="shell">
         <div class="foot-in">
           <div>
-            <img src="/images/el/logo.png" alt="MAVA" width="480" height="279" />
-            <p class="foot-co">{contact.company}</p>
+            <img src="/images/nav/logo-ngang-trang.png" alt="Nguyễn Anh Việt - Trainer, Coach" width="1000" height="248" />
+            {contact.company && <p class="foot-co">{contact.company}</p>}
             {checkout.legal.taxCode && <p>Mã số thuế: {checkout.legal.taxCode}</p>}
-            <p>{contact.address}</p>
+            {contact.address && <p>{contact.address}</p>}
           </div>
           <div class="foot-right">
             <p>Hotline <a href={`tel:${contact.hotlineTel}`}>{contact.hotline}</a></p>
-            <p>Email <a href={`mailto:${contact.email}`}>{contact.email}</a></p>
+            {contact.email && <p>Email <a href={`mailto:${contact.email}`}>{contact.email}</a></p>}
           </div>
         </div>
       </div>
@@ -265,7 +264,7 @@ const faqs = [
       const canvas = document.getElementById('co-qr') as HTMLCanvasElement | null;
       const suffix = canvas?.dataset.suffix || '';
       const phone = (reg.phone || '').replace(/\D/g, '');
-      // Cú pháp MAVA đối chiếu: họ tên + số điện thoại + tên khoá học.
+      // Cú pháp đối chiếu: họ tên + số điện thoại + tên khoá học.
       // Ô nội dung của ngân hàng chỉ nhận được một số ký tự nhất định, nên cắt ở 50.
       const memoText = toTransferText(
         phone ? `${reg.name || ''} ${phone} ${suffix}` : `Ho ten SDT ${suffix}`

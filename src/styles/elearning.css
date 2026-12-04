@@ -5,18 +5,18 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500..900&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap');
 
 :root {
-  --ink: #0b1e35;
-  --ink-2: #13314f;
-  --ink-3: #1c4571;
-  --ink-line: #2a4d77;
+  --ink: #0b2545;
+  --ink-2: #13315c;
+  --ink-3: #1d4273;
+  --ink-line: #2a4a7a;
 
   --paper: #eef3f9;
   --surface: #ffffff;
 
-  --beam: #ffce1f;
-  --beam-2: #f0a500;
-  --beam-ink: #7a5300;
-  --beam-wash: #fff6d6;
+  --beam: #d4af37;
+  --beam-2: #b8942c;
+  --beam-ink: #6b5410;
+  --beam-wash: #faf3e2;
 
   --sky: #4fa0f0;
   --sky-soft: #dceafb;
@@ -35,8 +35,8 @@
   --r-panel: 18px;
   --r-btn: 9px;
 
-  --lift: 0 18px 44px -22px rgba(11, 30, 53, 0.45);
-  --lift-sm: 0 6px 18px -10px rgba(11, 30, 53, 0.35);
+  --lift: 0 18px 44px -22px rgba(11, 37, 69, 0.45);
+  --lift-sm: 0 6px 18px -10px rgba(11, 37, 69, 0.35);
 }
 
 * {
@@ -199,8 +199,8 @@ h3 {
 
 .btn-beam {
   background: var(--beam);
-  color: #2b1f00;
-  box-shadow: 0 10px 26px -12px rgba(240, 165, 0, 0.85);
+  color: #0b2545;
+  box-shadow: 0 10px 26px -12px rgba(184, 148, 44, 0.85);
 }
 
 .btn-beam:hover {
@@ -228,7 +228,7 @@ h3 {
   position: sticky;
   top: 0;
   z-index: 60;
-  background: rgba(11, 30, 53, 0.94);
+  background: rgba(11, 37, 69, 0.94);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
@@ -241,7 +241,8 @@ h3 {
 }
 
 .brand img {
-  height: 32px;
+  /* Logo ngang 4:1, cần cao hơn logo cũ thì dòng chữ TRAINER · COACH mới đọc được. */
+  height: 42px;
   width: auto;
 }
 
@@ -295,8 +296,8 @@ h3 {
   pointer-events: none;
   background: radial-gradient(
     ellipse 52% 50% at 50% 42%,
-    rgba(255, 206, 31, 0.16),
-    rgba(255, 206, 31, 0.05) 45%,
+    rgba(212, 175, 55, 0.16),
+    rgba(212, 175, 55, 0.05) 45%,
     transparent 72%
   );
 }
@@ -343,13 +344,13 @@ h3 {
   display: inline-block;
   margin-top: 26px;
   padding: 12px 22px;
-  border: 1px solid rgba(255, 206, 31, 0.36);
+  border: 1px solid rgba(212, 175, 55, 0.36);
   border-radius: 12px;
-  background: rgba(255, 206, 31, 0.12);
+  background: rgba(212, 175, 55, 0.12);
   font-size: 16px;
   font-weight: 600;
   line-height: 1.5;
-  color: #ffdf7a;
+  color: #e8c766;
   text-wrap: balance;
 }
 
@@ -372,8 +373,8 @@ h3 {
 .trust {
   background: var(--ink-2);
   padding: 22px 0;
-  border-top: 1px solid rgba(255, 206, 31, 0.28);
-  border-bottom: 1px solid rgba(255, 206, 31, 0.28);
+  border-top: 1px solid rgba(212, 175, 55, 0.28);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.28);
 }
 
 .trust-in {
@@ -517,7 +518,7 @@ h3 {
 
 .vs-lede mark {
   color: inherit;
-  background: linear-gradient(transparent 55%, rgba(255, 206, 31, 0.75) 55%);
+  background: linear-gradient(transparent 55%, rgba(212, 175, 55, 0.75) 55%);
   padding: 0 3px;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
@@ -612,7 +613,7 @@ h3 {
 }
 
 .vs-yes .vs-ico {
-  background: rgba(255, 206, 31, 0.14);
+  background: rgba(212, 175, 55, 0.14);
   color: var(--beam);
 }
 
@@ -719,7 +720,7 @@ h3 {
   padding-left: 3px;
   border-radius: 50%;
   background: var(--beam);
-  color: #2b1f00;
+  color: #0b2545;
   box-shadow: 0 8px 22px -8px rgba(0, 0, 0, 0.6);
   transition: transform 0.16s ease, background 0.16s ease;
 }
@@ -775,7 +776,7 @@ h3 {
   padding: 22px 20px;
   border-radius: 14px;
   background: linear-gradient(150deg, var(--beam) 0%, #f6b800 58%, #e09a00 100%);
-  color: #3d2b00;
+  color: #0b2545;
   box-shadow: 0 14px 30px -16px rgba(0, 0, 0, 0.7);
 }
 
@@ -842,14 +843,14 @@ h3 {
   margin-top: 5px;
   width: 16px;
   height: 16px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23ffce1f'/%3E%3Cpath d='M6.3 4.5l5 3.5-5 3.5z' fill='%232b1f00'/%3E%3C/svg%3E") center / contain no-repeat;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23d4af37'/%3E%3Cpath d='M6.3 4.5l5 3.5-5 3.5z' fill='%230b2545'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 .part-out {
   margin-top: 22px;
   border-radius: 10px;
-  border: 1px solid rgba(255, 206, 31, 0.32);
-  background: rgba(255, 206, 31, 0.1);
+  border: 1px solid rgba(212, 175, 55, 0.32);
+  background: rgba(212, 175, 55, 0.1);
   padding: 15px 18px;
   font-size: 15.5px;
   line-height: 1.5;
@@ -933,9 +934,9 @@ h3 {
 .coach-clients {
   margin-top: 30px;
   padding: 24px 26px 26px;
-  border: 1px solid rgba(255, 206, 31, 0.32);
+  border: 1px solid rgba(212, 175, 55, 0.32);
   border-radius: var(--r-panel);
-  background: rgba(255, 206, 31, 0.07);
+  background: rgba(212, 175, 55, 0.07);
 }
 
 .coach-clients-h {
@@ -956,7 +957,7 @@ h3 {
   font-weight: 600;
   color: #fff;
   background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 206, 31, 0.4);
+  border: 1px solid rgba(212, 175, 55, 0.4);
   border-radius: 999px;
   padding: 8px 16px;
 }
@@ -996,7 +997,7 @@ h3 {
 }
 
 .fit-yes {
-  border-color: rgba(240, 165, 0, 0.45);
+  border-color: rgba(184, 148, 44, 0.45);
   background: #fffdf6;
 }
 
@@ -1064,14 +1065,14 @@ h3 {
 }
 
 .fit-yes .fit-ico {
-  background: #fff1c2;
+  background: #f6ebcd;
   color: var(--beam-ink);
 }
 
 .fit-yes .fit-ico::after {
   content: '✓';
   background: var(--beam);
-  color: #3d2b00;
+  color: #0b2545;
 }
 
 .fit-no .fit-ico {
@@ -1173,7 +1174,7 @@ h3 {
 .price-now {
   margin-top: 26px;
   background: var(--beam);
-  color: #2b1f00;
+  color: #0b2545;
   border-radius: var(--r-panel);
   padding: 24px 26px;
 }
@@ -1181,7 +1182,7 @@ h3 {
 .price-now-lab {
   font-size: 14px;
   font-weight: 600;
-  color: #6b4d00;
+  color: #6b5410;
 }
 
 .price-now-num {
@@ -1215,7 +1216,7 @@ h3 {
   padding: 16px 18px;
   border: 2px solid var(--beam);
   border-radius: var(--r-panel);
-  background: rgba(255, 206, 31, 0.1);
+  background: rgba(212, 175, 55, 0.1);
   font-size: 16px;
   font-weight: 700;
   color: #fff;
@@ -1226,7 +1227,7 @@ h3 {
   font-weight: 900;
   font-size: 30px;
   line-height: 1;
-  color: #2b1f00;
+  color: #0b2545;
   background: var(--beam);
   border-radius: 8px;
   padding: 9px 12px;
@@ -1348,7 +1349,7 @@ h3 {
    trình duyệt vẫn lấy 480px làm bề ngang và kéo bẹp logo. Phải đặt width: auto. */
 .foot img {
   width: auto;
-  height: 44px;
+  height: 52px;
   margin-bottom: 16px;
 }
 
@@ -1408,7 +1409,7 @@ h3 {
   height: 54px;
   margin: 0 auto 20px;
   border-radius: 50%;
-  border: 5px solid rgba(255, 206, 31, 0.22);
+  border: 5px solid rgba(212, 175, 55, 0.22);
   border-top-color: var(--beam);
   animation: wait-rot 0.9s linear infinite;
 }
@@ -1447,7 +1448,7 @@ h3 {
   position: fixed;
   inset: auto 0 0 0;
   z-index: 70;
-  background: rgba(11, 30, 53, 0.97);
+  background: rgba(11, 37, 69, 0.97);
   backdrop-filter: blur(10px);
   border-top: 1px solid var(--ink-line);
   padding: 11px 16px calc(11px + env(safe-area-inset-bottom));
@@ -1492,7 +1493,7 @@ h3 {
   border: 0;
   border-radius: 50%;
   background: var(--beam);
-  color: #2b1f00;
+  color: #0b2545;
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
   cursor: pointer;
   opacity: 0;
