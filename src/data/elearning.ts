@@ -241,7 +241,7 @@ export const trainer = {
     'Topas Group',
   ],
   story: [
-    'Với hơn 6 năm trong lĩnh vực Đào tạo và Phát triển con người, tôi đã trực tiếp tổ chức và đào tạo hơn 6.000 học viên tại Việt Nam.',
+    'Với hơn 8 năm trong lĩnh vực Đào tạo và Phát triển con người, tôi đã trực tiếp tổ chức và đào tạo hơn 8.000 học viên tại Việt Nam.',
     'Trong hành trình đó, tôi chứng kiến một nghịch lý lặp đi lặp lại ở gần như mọi doanh nghiệp: người giỏi nhất thì bận nhất, nên kinh nghiệm quý nhất lại là thứ không bao giờ được viết ra. Đến khi họ rời đi, tổ chức phải xây lại từ đầu.',
     'Bản thân tôi cũng từng mất trọn những đêm cuối tuần chỉ để soạn một bộ giáo án rồi sửa tới sửa lui mà vẫn thấy chưa đủ hoàn hảo để đem ra dùng. Kỹ năng Đóng gói Tri thức là quy trình tôi đúc kết để không ai phải đi lại con đường vòng đó nữa.',
   ],
