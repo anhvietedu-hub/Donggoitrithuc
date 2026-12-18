@@ -1661,3 +1661,92 @@ h3 {
     padding-bottom: 76px;
   }
 }
+
+
+/* ---------- thanh thông tin chương trình offline ---------- */
+
+.info {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.info-in {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+}
+
+.info-in > div {
+  padding: 22px 20px;
+  text-align: center;
+  border-left: 1px solid var(--line);
+}
+
+.info-in > div:first-child {
+  border-left: 0;
+}
+
+.info-in span {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--slate-2);
+}
+
+.info-in strong {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--display);
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+@media (max-width: 720px) {
+  .info-in {
+    grid-template-columns: 1fr;
+  }
+  .info-in > div {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    padding: 14px 20px;
+  }
+  .info-in > div:first-child {
+    border-top: 0;
+  }
+}
+
+/* ---------- đăng ký liên hệ ---------- */
+
+.contact {
+  margin-top: 34px;
+  text-align: center;
+}
+
+.contact-lede {
+  max-width: 56ch;
+  margin: 0 auto;
+  font-size: 17px;
+  color: #cddff0;
+}
+
+.contact-phone {
+  display: inline-block;
+  margin-top: 22px;
+  font-family: var(--display);
+  font-size: clamp(34px, 6vw, 56px);
+  font-weight: 900;
+  letter-spacing: 0.01em;
+  color: var(--beam);
+  text-decoration: none;
+}
+
+.contact-cta {
+  margin-top: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}

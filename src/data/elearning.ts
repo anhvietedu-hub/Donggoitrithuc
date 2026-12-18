@@ -1,65 +1,31 @@
-// Nội dung landing page khoá E-Learning "Kỹ năng Đóng gói Tri thức".
+// Nội dung landing page chương trình đào tạo offline "Kỹ năng Đóng gói Tri thức".
 // Nguồn: file Landing_page_E-Learning_Ky_nang_Dong_goi_Tri_thuc.docx do khách hàng cung cấp.
 
 export const course = {
-  label: 'Khoá học online',
+  label: 'Chương trình đào tạo offline',
   title: 'Kỹ năng Đóng gói Tri thức',
   promise:
-    'Biến kiến thức, kinh nghiệm của bạn thành bộ tài liệu đào tạo nhờ dây chuyền Đóng gói 5 Lớp với sự hỗ trợ AI chỉ trong 30 phút',
+    'Biến kiến thức, kinh nghiệm của đội ngũ thành bộ tài liệu đào tạo ngay trong một ngày, nhờ dây chuyền Đóng gói 5 Lớp với sự hỗ trợ của AI',
   lede:
-    'Bộ công thức giúp Trainer, Quản lý và chuyên gia nội bộ tự tay sản xuất trọn bộ 5 tài liệu đào tạo mà không cần biết viết lách, không cần biết thiết kế.',
-  cadence: 'Mỗi ngày 30 phút. Sau 7 ngày bạn có bộ tài liệu đào tạo đầu tiên của riêng mình.',
+    'Chương trình huấn luyện 1 ngày tại doanh nghiệp cho Trainer, quản lý và chuyên gia nội bộ: tự tay làm ra trọn bộ 5 tài liệu đào tạo mà không cần biết viết lách, không cần biết thiết kế.',
+  cadence: 'Học viên rời lớp với bộ tài liệu đào tạo đầu tiên của riêng mình.',
   partCount: 5,
-  lessonCount: 28,
-  seatLimit: 10,
-  originalPrice: 4990000,
-  price: 699000,
-  discountPercent: 86,
-  countdownMinutes: 30,
+  format: 'Offline tại doanh nghiệp',
+  duration: '1 ngày',
+  tuition: 'Liên hệ báo giá',
 };
 
-// Form đăng ký đổ thẳng về Google Sheet qua một Google Apps Script dạng Web App.
-// Mã script nằm ở google-apps-script/dang-ky.gs, hướng dẫn cài ở đầu file đó.
-// Dán URL Web App (dạng https://script.google.com/macros/s/.../exec) vào endpoint.
-// Khi endpoint còn rỗng, bấm gửi sẽ hiện lời nhắc gọi hotline để trang không nuốt mất lead.
+// Địa chỉ Apps Script nhận thống kê truy cập (analytics.ts) cho trang báo cáo /bao-cao/.
+// Trang không còn form đăng ký; khách liên hệ qua điện thoại, Zalo, email.
 export const registerForm = {
   endpoint: 'https://script.google.com/macros/s/AKfycbyxiyO50dfNhYHFz7QhHwbqK-tLu9dnh-9ZChqCS9ysJNGiK0tIc6Z5C7XiThlNIKNjHg/exec',
 };
-
-// Trang thanh toán /thanh-toan/. Các ô để trống là thông tin đang chờ khách hàng xác nhận.
-// Chưa điền đủ phần bank thì ready = false: form vẫn hiện lời cảm ơn như cũ,
-// không chuyển học viên sang một trang thanh toán thiếu số tài khoản.
-export const checkout = {
-  bank: {
-    name: 'Ngân hàng Thương mại cổ phần Việt Nam Thịnh Vượng (VPBank)',
-    binKey: 'vpbank',
-    account: '0968126930',
-    holder: 'NGUYỄN ANH VIỆT',
-  },
-  // Nội dung chuyển khoản = họ tên + số điện thoại học viên + tên khoá học (hậu tố này).
-  // Bỏ dấu và ký tự đặc biệt vì nhiều ngân hàng lọc mất chúng.
-  transferSuffix: 'DGTT',
-  // Mô tả thật cách kích hoạt; không hứa "tự động" vì kích hoạt bằng tay.
-  activation: 'Tôi sẽ liên hệ và kích hoạt tài khoản học cho bạn muộn nhất 24 giờ sau khi nhận được học phí.',
-  zalo: '0968 126 930',
-  facebook: 'https://www.facebook.com/viettrainer/',
-  // Thu vào tài khoản cá nhân nên không có pháp nhân; để trống thì trang tự ẩn mục này.
-  legal: {
-    company: '',
-    taxCode: '',
-  },
-};
-
-export function checkoutReady() {
-  const b = checkout.bank;
-  return Boolean(b.name && b.binKey && b.account && b.holder && checkout.transferSuffix);
-}
 
 export const contact = {
   hotline: '0968 126 930',
   hotlineTel: '0968126930',
   zalo: 'https://zalo.me/0968126930',
-  email: '',
+  email: 'anhvietedu@gmail.com',
   company: '',
   address: '',
 };
@@ -193,7 +159,7 @@ export const curriculum = [
       'Vì sao lớp học không có đo lường thì không chứng minh được hiệu quả đào tạo',
       'Kỹ thuật trích xuất bộ 10 đến 20 câu trắc nghiệm trực tiếp từ Outline và Slide vừa tạo',
       'Chuẩn hoá đáp án, độ khó và bám sát mục tiêu học tập',
-      'Xuất ra Word để in, hoặc chuyển thành form online chấm điểm tự động',
+      'Xuất ra Word để in phát cho lớp, hoặc chuyển thành form online chấm điểm tự động',
     ],
     outcome: 'Có ngay công cụ đo lường mức độ tiếp thu của học viên sau mỗi buổi.',
   },
@@ -211,14 +177,6 @@ export const curriculum = [
     ],
     outcome: 'Cầm lesson plan lên lớp và chạy đúng timeline từ đầu đến cuối.',
   },
-];
-
-export const elearningPerks = [
-  'Học mọi lúc, mọi nơi, trên máy tính hoặc điện thoại, không cần sắp lịch nghỉ làm.',
-  'Truy cập trọn đời, xem lại không giới hạn. Thao tác nào chưa kịp làm theo thì tua lại làm cùng.',
-  'Học theo từng module ngắn 10 đến 15 phút. Mỗi ngày 30 phút, vừa học vừa làm ra sản phẩm.',
-  'Cập nhật miễn phí trọn đời. Công cụ thay đổi, bài học được cập nhật, bạn luôn xem bản mới nhất.',
-  'Hỗ trợ hỏi đáp trong nhóm học viên riêng.',
 ];
 
 export const trainer = {
@@ -280,33 +238,6 @@ export const gallery = [
   },
 ];
 
-export const gifts = [
-  {
-    name: 'Bộ Form biểu mẫu chuẩn hoá',
-    image: '/images/el/gifts/qua-1',
-    body: 'Khung Outline, khung Lesson Plan, khung Workbook. Điền vào là dùng được ngay, không cần nghĩ từ đầu.',
-    value: 500000,
-  },
-  {
-    name: 'Thư viện câu lệnh Đóng gói Tri thức',
-    image: '/images/el/gifts/qua-2',
-    body: 'Bộ câu lệnh đã kiểm chứng cho từng bước: dàn ý, slide, bộ đề trắc nghiệm, lesson plan.',
-    value: 500000,
-  },
-  {
-    name: 'Bộ template Slide',
-    image: '/images/el/gifts/qua-3',
-    body: 'Mẫu slide đào tạo phong cách tối giản, sẵn sàng thay màu sắc và logo doanh nghiệp bạn.',
-    value: 500000,
-  },
-  {
-    name: 'Cộng đồng học viên của tôi',
-    image: '/images/el/gifts/qua-4',
-    body: 'Nơi chia sẻ tài liệu, nhận góp ý cho sản phẩm bạn đóng gói.',
-    value: 500000,
-  },
-];
-
 // icon: tên icon trong ElearningPage.astro (fitIcons).
 export const audienceFit = [
   { icon: 'trainer', text: 'Bạn là Trainer, Coach, giảng viên nội bộ cần chuẩn hoá giáo án và tiết kiệm thời gian soạn bài.' },
@@ -318,7 +249,7 @@ export const audienceFit = [
 
 export const audienceMisfit = [
   { icon: 'ready', text: 'Bạn muốn có sẵn tài liệu để dùng luôn, chứ không muốn tự tay làm ra sản phẩm của mình.' },
-  { icon: 'noexp', text: 'Bạn chưa có kinh nghiệm chuyên môn nào để đóng gói. Khoá học giúp hệ thống hoá cái bạn đã có, không tạo ra chuyên môn thay bạn.' },
+  { icon: 'noexp', text: 'Bạn chưa có kinh nghiệm chuyên môn nào để đóng gói. Chương trình giúp hệ thống hoá cái bạn đã có, không tạo ra chuyên môn thay bạn.' },
 ];
 
 // Video cảm nhận học viên trên kênh YouTube.
@@ -355,7 +286,3 @@ export const testimonialVideos = [
     role: 'Nhất Tín Logistics',
   },
 ];
-
-export function vnd(n: number) {
-  return n.toLocaleString('vi-VN') + 'đ';
-}
